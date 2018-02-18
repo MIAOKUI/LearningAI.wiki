@@ -1,3 +1,31 @@
-#### 线性回归，逻辑回归， 多层神经网络， softmax回归
-#### 不同激活函数极其特性
-#### 
+# AI与机器学习简明笔记
+
+## 线性回归与深度神经网络
+#### 1. 线性回归，逻辑回归
+#### 2. 多层神经网络， softmax回归
+#### 3. 激活函数极其特性
+#### 4. 梯度消失与梯度爆炸
+#### 5. 梯度优化算法
+#### 6. 正则化理论，Ridge, Lasso
+
+## 树相关算法
+#### 1. 决策树，ID3，C4.5，CART
+#### 2. 集成算法，bagging, boosting, stacking
+#### 3. 树集成算法， RandomForest, Adaboost, GBDT
+
+## 分类算法
+#### 1. KNN
+#### 2. SVM
+
+## 聚类算法
+#### 1. 距离定义
+#### 2. 聚类算法， kmeans, Kmedoid, AffinityPropagation, 层次聚类， DBSCAN， MODLE_based
+
+## 降维算法
+#### 1. PCA，KernelPCA， ICA， 字典学习， LDA（LinearDiscriminationAnalysis）
+#### 2. LDA（LatentDirchletAllocation）
+
+## 大数据相关
+#### 1. 决策树
+#### 2. 聚类
+#### 3. ALS推荐算法
