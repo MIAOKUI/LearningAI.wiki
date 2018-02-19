@@ -12,7 +12,33 @@
 ![logistic](images/fnn_2layer.png)
 
 如果W是多组权值形成的矩阵， 那么每一层网络将包含所谓多组神经元。 其实本质来说就是多次线性变换。而所谓的正向传播（Forward Propagation）
-就是特征信息从左向右的传播过程。 其实就是一层一层的进行矩阵运算。 
+就是特征信息从左向右的传播过程。 其实就是一层一层的进行矩阵运算，其中产生的中间值可以使用数据结构记录下来，为反向传播过程的计算做准备。 
+
+### 2. 反向传播（Back Propagation）
+反向传播是对深度神经网络梯度求解的算法。本质来说就对在最终的损失函数上对里面隐藏参数求导。 
+
+### 2.1 对单层神经网络通过反向传播求梯度
+![logistic](images/bp_logistic.png)
+此时我们换了一种方式理解梯度求解， 从损失函数开始，对其内部的变量分级求导：
+
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;d(a)=\frac{\partial{L(a,y)}}{\partial{a}}=\frac{\partial{(-ylog(a)-(1-y)log(1-a))}}{\partial{a}}=-\frac{y}{a}+\frac{1-y}{1-a}"/> 
+
+
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;d(z)=d(a).\frac{\partial{a}}{\partial{a}}=\frac{\partial{(\frac{1}{1+e^{-z}}})}{\partial{(z)}}=(-\frac{y}{a}+\frac{1-y}{1-a}).a(1-a)=a-y"/>
+ 
+ 
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;d(w)=d(z).\frac{\partial{z}}{\partial{w}}=\frac{\partial{(W^Tx+b)}}{\partial{(z)}}=(a-y)*x"/>
+
+
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;d(b)=d(z).\frac{\partial{z}}{\partial{w}}=\frac{\partial{(W^Tx+b)}}{\partial{(z)}}=(a-y)"/>
+
+至此我们通过反向传播的方式获得了权值向量w和b的梯度。 
+
+
+
+### 2.2 对于含有一个隐藏层的神经网络求梯度
+
+### 2.3 对与N层神经网络求梯度
 
 
 
