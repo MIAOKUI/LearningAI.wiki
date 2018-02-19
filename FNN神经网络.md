@@ -24,7 +24,7 @@
 <img src="https://latex.codecogs.com/svg.latex?\Large&space;d(a)=\frac{\partial{L(a,y)}}{\partial{a}}=\frac{\partial{(-ylog(a)-(1-y)log(1-a))}}{\partial{a}}=-\frac{y}{a}+\frac{1-y}{1-a}"/> 
 
 
-<img src="https://latex.codecogs.com/svg.latex?\Large&space;d(z)=d(a).\frac{\partial{a}}{\partial{a}}=\frac{\partial{(\frac{1}{1+e^{-z}}})}{\partial{(z)}}=(-\frac{y}{a}+\frac{1-y}{1-a}).a(1-a)=a-y"/>
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;d(z)=d(a).\frac{\partial{a}}{\partial{z}}=\frac{\partial{(\frac{1}{1+e^{-z}}})}{\partial{(z)}}=(-\frac{y}{a}+\frac{1-y}{1-a}).a(1-a)=a-y"/>
  
  
 <img src="https://latex.codecogs.com/svg.latex?\Large&space;d(w)=d(z).\frac{\partial{z}}{\partial{w}}=\frac{\partial{(W^Tx+b)}}{\partial{(z)}}=(a-y)*x"/>
@@ -35,11 +35,68 @@
 至此我们通过反向传播的方式获得了权值向量w和b的梯度。 
 
 
-
 ### 2.2 对于含有一个隐藏层的神经网络求梯度
+![logistic](images/bp_2layers.png)
 
-### 2.3 对与N层神经网络求梯度
 
+<div>
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;d(a[2])=-\frac{y}{a[2]}+\frac{1-y}{1-a[2]}"/> 
+<div/>
+
+<div>
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;d(z[2])=y-a[2]"/>  
+<div/>
+
+<div>
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;d(w[2])=d(z[2])g(a[1])^{'}"/>
+<div/>
+
+<div>
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;d(b[2])=d(z[2])"/>
+<div/>
+
+<div>
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;d(a[1])=W[1]d(z[2])"/>
+<div/>
+
+<div>
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;d(z[1])=W[1]d(z[2])*g[1](z[1])^{'}"/>
+<div/>
+
+<div>
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;d(W[1])=d(z[1])x^T"/>
+<div/>
+
+<div>
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;d(b[1])=d(z[1])"/>
+<div/>
+
+总体而言， BP算法求梯度，就是链式求导法则的应用。 但是值得注意的是，如果使用numpy矩阵运算库实现需要把每一步向前传播和向后传播
+的中间结果记录下来以便方便运算。 
+
+如果把三层网络拓展为n层， 每一层**l**的各项梯度为：
+<div>
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;d(a^{[l-1]})=W^{[l]}^Td(z^{[l]})"/>
+<div/>
+
+<div>
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;d(z^{[l]})=d(a^{[l]})*g(z^{[l]})^{'}"/>
+<div/>
+
+<div>
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;d(W^{[l]})=d(z[l])a^{[l-1]}^T"/>
+<div/>
+
+<div>
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;d(b[l])=d(z[l])"/>
+<div/>
+
+最终通过梯度下降迭代直至收敛与线性回归和逻辑回归相同。
+
+
+### 总结
+1. 正向传播是信息从特征传向预测结果的过程。
+2. 反向传播是损失从结果传向各个权值的过程， 具体表现为链式求导求各个梯度。 
 
 
 
