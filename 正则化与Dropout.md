@@ -22,7 +22,7 @@ test/dev主要是使用陌生样本对模型进行测试。 具体如何分割�
 数学形式如下：
 逻辑回归中表现为
 <div>
-<img src="https://latex.codecogs.com/svg.latex?\Large&space;J(w, b)=\frac{1}{m}\sum_{i=1}^{m}L(y^{(i)},\hat{y}^{(i)})+\frac{\lambda}{2m}||w||^{2}_2"/>
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;J(w,b)=\frac{1}{m}\sum_{i=1}^{m}L(y^{(i)},\hat{y}^{(i)})+\frac{\lambda}{2m}||w||^{2}_2"/>
 <div/>
 
 <div>
@@ -30,7 +30,7 @@ test/dev主要是使用陌生样本对模型进行测试。 具体如何分割�
 <div/>
 神经网络中表现为：
 <div>
-<img src="https://latex.codecogs.com/svg.latex?\Large&space;J(w, b)=\frac{1}{m}\sum_{l=1}^{L}L(y^{(i)},\hat{y}^{(i)})+\frac{\lambda}{2m}||w^{[l]}||^{2}_F"/>
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;J(w,b)=\frac{1}{m}\sum_{l=1}^{L}L(y^{(i)},\hat{y}^{(i)})+\frac{\lambda}{2m}||w^{[l]}||^{2}_F"/>
 <div/>
 
 <div>
@@ -49,7 +49,7 @@ L2范数可以理解为为损失函数增加了一个以坐标轴为心得椭圆
 
 #### 2.2 L1正则化
 <div>
-<img src="https://latex.codecogs.com/svg.latex?\Large&space;J(w, b)=\frac{1}{m}\sum_{i=1}^{m}L(y^{(i)},\hat{y}^{(i)})+\frac{\lambda}{2m}||w||_1"/>
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;J(w,b)=\frac{1}{m}\sum_{i=1}^{m}L(y^{(i)},\hat{y}^{(i)})+\frac{\lambda}{2m}||w||_1"/>
 <div/>
 
 <div>
@@ -57,7 +57,7 @@ L2范数可以理解为为损失函数增加了一个以坐标轴为心得椭圆
 <div/>
 神经网络中表现为：
 <div>
-<img src="https://latex.codecogs.com/svg.latex?\Large&space;J(w, b)=\frac{1}{m}\sum_{l=1}^{L}L(y^{(i)},\hat{y}^{(i)})+\frac{\lambda}{2m}||w^{[l]}||_1"/>
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;J(w,b)=\frac{1}{m}\sum_{l=1}^{L}L(y^{(i)},\hat{y}^{(i)})+\frac{\lambda}{2m}||w^{[l]}||_1"/>
 <div/>
 
 <div>
