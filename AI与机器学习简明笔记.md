@@ -4,7 +4,7 @@
 ##### [2. FNN神经网络](https://github.com/MIAOKUI/LearningAI/wiki/FNN%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C)
 ##### [3. 激活函数极其特性](https://github.com/MIAOKUI/LearningAI/wiki/%E6%BF%80%E6%B4%BB%E5%87%BD%E6%95%B0%E5%8F%8A%E5%85%B6%E7%89%B9%E6%80%A7)
 ##### [4. 正则化理论与Dropout](https://github.com/MIAOKUI/LearningAI/wiki/%E6%AD%A3%E5%88%99%E5%8C%96%E4%B8%8EDropout)
-##### 5. 梯度消失与梯度爆炸
+##### [5. 梯度消失与梯度爆炸](https://github.com/MIAOKUI/LearningAI/wiki/%E6%A2%AF%E5%BA%A6%E6%B6%88%E5%A4%B1%E4%BA%8E%E6%A2%AF%E5%BA%A6%E7%88%86%E7%82%B8)
 ##### 6. 梯度优化算法
 ***
 ### 树相关算法
