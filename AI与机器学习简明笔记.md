@@ -6,7 +6,6 @@
 ##### [4. 正则化理论与Dropout](https://github.com/MIAOKUI/LearningAI/wiki/%E6%AD%A3%E5%88%99%E5%8C%96%E4%B8%8EDropout)
 ##### 5. 梯度消失与梯度爆炸
 ##### 6. 梯度优化算法
-##### 7. 正则化理论，Ridge, Lasso
 ***
 ### 树相关算法
 ##### 1. 决策树，ID3，C4.5，CART
