@@ -2,7 +2,7 @@
 ### 线性回归与深度神经网络
 ##### [1. 线性回归，逻辑回归](https://github.com/MIAOKUI/LearningAI/wiki/%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92%EF%BC%8C%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92)
 ##### [2. FNN神经网络](https://github.com/MIAOKUI/LearningAI/wiki/FNN%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C)
-##### 3. 激活函数极其特性
+##### [3. 激活函数极其特性](https://github.com/MIAOKUI/LearningAI/wiki/%E6%BF%80%E6%B4%BB%E5%87%BD%E6%95%B0%E5%8F%8A%E5%85%B6%E7%89%B9%E6%80%A7)
 ##### 4. 梯度消失与梯度爆炸
 ##### 5. 梯度优化算法
 ##### 6. 正则化理论，Ridge, Lasso
