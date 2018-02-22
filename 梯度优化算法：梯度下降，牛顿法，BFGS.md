@@ -27,12 +27,12 @@ Repeat until convergence {
 <img src="https://latex.codecogs.com/svg.latex?\Large&space;l^{'}(\theta)=f(x)=0"/>所对应的点。画成上图中的曲线， 为了最快到达0点，
 可以通过使用代价函数的二阶导数求出最合适的变化方向。 写成数学形式如下：
 
-<img src="https://latex.codecogs.com/svg.latex?\Large&space;\theta:=\theta - \frac{l^{'}(\theta)}{l^{''}(\theta)}"/>
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;\theta:=\theta-\frac{l^{'}(\theta)}{l^{''}(\theta)}"/>
 
 由于如果权值是高维， 二节导数将会变成一个矩阵，所谓海森矩阵：
 ![](images/hasen_matrix.png)
 <div>
-<img src="https://latex.codecogs.com/svg.latex?\Large&space;\theta:=\theta - H^{-1}\bigtriangledown_{\theta}(\theta)"/>
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;\theta:=\theta-H^{-1}\bigtriangledown_{\theta}(\theta)"/>
 <div/>
 <div>
 <img src="https://latex.codecogs.com/svg.latex?\Large&space;H^{-1}=\frac{\partial^{2}{\theta}}{\partial{\theta_i}\partial{\theta_j}}"/>
