@@ -8,7 +8,7 @@
 ##### [6. 梯度优化算法](https://github.com/MIAOKUI/LearningAI/wiki/%E6%A2%AF%E5%BA%A6%E4%BC%98%E5%8C%96%E7%AE%97%E6%B3%95%EF%BC%9A%E6%A2%AF%E5%BA%A6%E4%B8%8B%E9%99%8D%EF%BC%8C%E7%89%9B%E9%A1%BF%E6%B3%95%EF%BC%8CBFGS)
 ***
 ### 树相关算法
-##### 1. 决策树，ID3，C4.5，CART
+##### [1. 决策树，ID3，C4.5，CART](https://github.com/MIAOKUI/LearningAI/wiki/%E5%86%B3%E7%AD%96%E6%A0%91%E7%9B%B8%E5%85%B3%E7%AE%97%E6%B3%95)
 ##### 2. 集成算法，bagging, boosting, stacking
 ##### 3. 树集成算法， RandomForest, Adaboost, GBDT
 ***
