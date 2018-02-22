@@ -9,8 +9,7 @@
 ***
 ### 树相关算法
 ##### [1. 决策树，ID3，C4.5，CART](https://github.com/MIAOKUI/LearningAI/wiki/%E5%86%B3%E7%AD%96%E6%A0%91%E7%9B%B8%E5%85%B3%E7%AE%97%E6%B3%95)
-##### 2. 集成算法，bagging, boosting, stacking
-##### 3. 树集成算法， RandomForest, Adaboost, GBDT
+##### [2. 集成算法，bagging, boosting, stacking](https://github.com/MIAOKUI/LearningAI/wiki/%E9%9B%86%E6%88%90%E7%AE%97%E6%B3%95)
 ***
 ### 分类算法
 ##### 1. KNN
