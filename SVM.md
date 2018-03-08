@@ -105,7 +105,7 @@
 
 &emsp;&emsp;在线性不可分的情况下，支持向量机通过某种事先选择的非线性映射（核函数）将输入变量映射到一个高维空间中，在这个高维空间中构造最优分类超平面。
 
-<img src="https://latex.codecogs.com/svg.latex?\arg\underset{\alpha_i\geq0}{\max}\underset{\omega,b}{\min}L(\omega,b,\alpha_i)=\begin{cases}\arg\underset{\alpha_i\geq0}{\max}\{{\sum_{i=1}^n{\alpha_i}-{\frac{1}{2}\sum_{i=1}^n\sum_{j=1}^n{\alpha_i\alpha_jy_iy_j{K}(x_i, x_j)}}}\}\\st.\quad\sum_{i=1}^n{\alpha_iy_j}=0\end{cases}(10)">
+<img src="https://latex.codecogs.com/svg.latex?\arg\underset{\alpha_i\geq0}{\max}\underset{\omega,b}{\min}L(\omega,b,\alpha_i)=\begin{cases}\arg\underset{\alpha_i\geq0}{\max}\{{\sum_{i=1}^n{\alpha_i}-{\frac{1}{2}\sum_{i=1}^n\sum_{j=1}^n{\alpha_i\alpha_jy_iy_j{K}(x_i,x_j)}}}\}\\st.\quad\sum_{i=1}^n{\alpha_iy_j}=0\end{cases}(10)">
 
 - 原始方法
 
