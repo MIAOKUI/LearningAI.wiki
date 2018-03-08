@@ -33,15 +33,15 @@
 由平行平面的距离公式可计算<img src="https://latex.codecogs.com/svg.latex?\Large&space;H_1">和
 <img src="https://latex.codecogs.com/svg.latex?\Large&space;H_2">之间的距离：
 
-<img src="https://latex.codecogs.com/svg.latex?\Large&space;D_{H_1,H_2} = \frac {2} {||\omega||}">
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;D_{H_1,H_2}=\frac{2}{||\omega||}">
 
 目标问题即可转化为凸优化问题：
 <div>
-<img src="https://latex.codecogs.com/svg.latex?\Large&space;\begin{cases}\qquad \arg \underset{\omega,b}{\max}{\frac {2} {||\omega||}} \\st. \quad y_i(\omega x_i + b) - 1 \geq 0\end{cases} (1)">
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;\begin{cases}\qquad\arg\underset{\omega,b}{\max}{\frac{2}{||\omega||}}\\st.\quad{y_i}(\omega{x_i}+b)-1\geq0\end{cases}{(1)}">
 <div/>
 为方便将该问题转化为拉格朗日条件极值问题，先将求max转化为求min问题，如下：
 <div>
-<img src="https://latex.codecogs.com/svg.latex?\Large&space;\begin{cases}\qquad \arg \underset{\omega,b}{\min} {\frac {1} {2} ||\omega||^2} \\st. \quad y_i(\omega x_i + b) - 1 \geq 0\end{cases} (2)">
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;\begin{cases}\qquad\arg\underset{\omega,b}{\min}{\frac{1}{2}||\omega||^2}\\st.\quad{y_i}(\omega{x_i}+b)-1\geq{0}\end{cases}{(2)}">
 <div/>
 
 其中<img src="https://latex.codecogs.com/svg.latex?\Large&space;\frac{1}{2}">和平方是因为后面需要求导，可以起到简化推导公式的作用。
