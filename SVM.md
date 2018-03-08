@@ -2,7 +2,7 @@
 
 ### 1.1 目标函数
 
-&emsp;&emsp;有N个训练数据的正负样本，标记为<img src="https://latex.codecogs.com/svg.latex?\Large&space;\{X,Y\},y_i\in\{-1,1\}, x_i \in \Bbb R^d">，有一个超平面:
+&emsp;&emsp;有N个训练数据的正负样本，标记为<img src="https://latex.codecogs.com/svg.latex?\Large&space;\{X,Y\},y_i\in\{-1,1\},\hspace{0.2cm}x_i\in\Bbb{R^d}">，有一个超平面:
 
 <img src="https://latex.codecogs.com/svg.latex?\Large&space;H:\omega^Tx+b=0">
 
@@ -20,15 +20,15 @@
 上的样本点就是支持向量。那么其它的样本点都将落
 于<img src="https://latex.codecogs.com/svg.latex?\Large&space;H_1">和<img src="https://latex.codecogs.com/svg.latex?\Large&space;H_2">之外，也就是满足如下约束：
 <div>
-<img src="https://latex.codecogs.com/svg.latex?\Large&space;H_1:\omega^Tx_i+b\geq1\quad for \quad y_i=1">
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;H_1:\omega^Tx_i+b\geq1\quad{for}\quad{y_i=1}">
 <div/>
 <div>
-<img src="https://latex.codecogs.com/svg.latex?\Large&space;H_2:\omega^Tx_i+b\leq-1\quad for \quad y_i=-1">
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;H_2:\omega^Tx_i+b\leq-1\quad{for}\quad{y_i=1}">
 <div/>
 
 写成统一的式子就是：
 
-<img src="https://latex.codecogs.com/svg.latex?\Large&space;y_i(\omega^Tx_i + b) - 1 \geq 0">
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;y_i(\omega^Tx_i+b)-1{\geq}0">
 
 由平行平面的距离公式可计算<img src="https://latex.codecogs.com/svg.latex?\Large&space;H_1">和
 <img src="https://latex.codecogs.com/svg.latex?\Large&space;H_2">之间的距离：
