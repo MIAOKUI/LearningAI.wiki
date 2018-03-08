@@ -37,7 +37,7 @@
 
 目标问题即可转化为凸优化问题：
 <div>
-<img src="https://latex.codecogs.com/svg.latex?\Large&space;\begin{cases}\qquad\arg\underset{\omega,b}{\max}{\frac{2}{||\omega||}}\\st.\quad{y_i}(\omega{x_i}+b)-1\geq0\end{cases}{(1)}">
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;\begin{cases}\qquad\arg\underset{\omega,b}{\max}{\frac{2}{||\omega||}}\\st.\quad{y_i}(\omega{x_i}+b)-1\geq{0}\end{cases}{(1)}">
 <div/>
 为方便将该问题转化为拉格朗日条件极值问题，先将求max转化为求min问题，如下：
 <div>
@@ -53,13 +53,13 @@
 上述凸优化问题目标函数和约束条件可得如下拉格朗日方程：
 
 <div>
-<img src="https://latex.codecogs.com/svg.latex?\begin{aligned}L(\omega,b,\alpha_i) &= {\frac {1} {2} ||\omega||^2} - {\sum_{i=1}^n \alpha_i(y_i(\omega x_i + b) - 1)} \\&= {\frac {1} {2} ||\omega||^2} - {\sum_{i=1}^n \alpha_iy_i(\omega x_i + b)} + {\sum_{i=1}^n \alpha_i}\end{aligned} (3)">
+<img src="https://latex.codecogs.com/svg.latex?\begin{aligned}L(\omega,b,\alpha_i)\\&={\frac{1}{2}||\omega||^2}-{\sum_{i=1}^n\alpha_i(y_i(\omega{x_i}+b)-1)}\\&={\frac{1}{2}||\omega||^2}-{\sum_{i=1}^n\alpha_iy_i(\omega{x_i}+b)}+{\sum_{i=1}^n\alpha_i}\end{aligned}{(3)}">
 <div/>
 
 得如下严格的不等式约束的拉格朗日条件极值公式：
 
 <div>
-<img src="https://latex.codecogs.com/svg.latex?\underset{\omega, b}{\min} \underset{\alpha_i \geq 0}{ \max} L(\omega, b, \alpha_i)(4)">
+<img src="https://latex.codecogs.com/svg.latex?\underset{\omega,b}{\min}\underset{\alpha_i\geq0}{\max}L(\omega,b,\alpha_i)\hspace{1cm}{(4)}">
 <div/>
 
 <font face="楷体">注：上面式子中的max可理解为对约束条件的保护</font>
@@ -69,35 +69,35 @@
 &emsp;&emsp;（4）式是一个凸规划问题，其意义是先对<img src="https://latex.codecogs.com/svg.latex?\alpha">求偏导，
 令其等于0消掉<img src="https://latex.codecogs.com/svg.latex?\alpha">，然后再对<img src="https://latex.codecogs.com/svg.latex?\omega">和
 <img src="https://latex.codecogs.com/svg.latex?b">求
-<img src="https://latex.codecogs.com/svg.latex?L(\omega, b, \alpha_i)">
+<img src="https://latex.codecogs.com/svg.latex?L(\omega,b,\alpha_i)">
 的最小值。要直接求解（4）式是有难度的，通过消去拉格朗日系数来化简方程，对我们的问题无济于事。所幸这个问题可以通过拉格朗日对偶问题来解决，为此我们对（4）式做等价对偶变换：
 
-<img src="https://latex.codecogs.com/svg.latex?\underset{\omega, b}{\min} \underset{\alpha_i \geq 0}{ \max} L(\omega, b, \alpha_i)=\underset{\alpha_i \geq 0}{ \max} \underset{\omega, b}{\min} L(\omega, b, \alpha_i)">
+<img src="https://latex.codecogs.com/svg.latex?\underset{\omega,b}{\min}\underset{\alpha_i\geq0}{\max}L(\omega,b,\alpha_i)=\underset{\alpha_i\geq0}{\max}\underset{\omega,b}{\min}L(\omega,b,\alpha_i)">
 
 上式即为对偶变换，这样就把凸优化问题转化成了对偶问题：
 
-<img src="https://latex.codecogs.com/svg.latex?\arg \underset{\alpha_i \geq 0}{ \max} \underset{\omega, b}{\min} L(\omega, b, \alpha_i) (5)">
+<img src="https://latex.codecogs.com/svg.latex?\arg\underset{\alpha_i\geq0}{\max}\underset{\omega,b}{\min}L(\omega,b,\alpha_i){(5)}">
 
 &emsp;&emsp;其意义是：原凸优划问题可以转化为先对<img src="https://latex.codecogs.com/svg.latex?\omega">和<img src="https://latex.codecogs.com/svg.latex?b">求偏导，
 令其等于0消掉<img src="https://latex.codecogs.com/svg.latex?\omega">和<img src="https://latex.codecogs.com/svg.latex?b">，
 然后再对<img src="https://latex.codecogs.com/svg.latex?\alpha">求
-<img src="https://latex.codecogs.com/svg.latex?L(\omega, b, \alpha_i)">的最大值。下面我们就来求解（5）式，
+<img src="https://latex.codecogs.com/svg.latex?L(\omega,b,\alpha_i)">的最大值。下面我们就来求解（5）式，
 为此我们先计算<img src="https://latex.codecogs.com/svg.latex?\omega">和
 <img src="https://latex.codecogs.com/svg.latex?b">的偏导数。由（3）式有：
 
 <div>
-<img src="https://latex.codecogs.com/svg.latex?\frac {\partial{L(\omega, b, \alpha_i)}}{\partial{\omega}} = \omega - \sum_{i=1}^n {\alpha_i y_i x_i} = 0 \Rightarrow \omega =  \sum_{i=1}^n {\alpha_i y_i x_i}(6)">
+<img src="https://latex.codecogs.com/svg.latex?\frac{\partial{L(\omega,b,\alpha_i)}}{\partial{\omega}}=\omega-\sum_{i=1}^n{\alpha_iy_ix_i}=0\Rightarrow\omega=\sum_{i=1}^n{\alpha_iy_ix_i}(6)">
 <div/>
 
-<img src="https://latex.codecogs.com/svg.latex?\frac {\partial{L(\omega, b, \alpha_i)}}{\partial{b}} = -\sum_{i=1}^n{\alpha_i y_i} = 0 \Rightarrow \sum_{i=1}^n{\alpha_i y_i} = 0(7)">
+<img src="https://latex.codecogs.com/svg.latex?\frac{\partial{L(\omega,b,\alpha_i)}}{\partial{b}}=-\sum_{i=1}^n{\alpha_iy_i}=0\Rightarrow\sum_{i=1}^n{\alpha_iy_i}=0\hspace{1cm}(7)">
 
 将（6）（7）带入（3）式得：
 
-<img src="https://latex.codecogs.com/svg.latex?\begin{aligned}\underset{\omega, b}{\min} {L(\omega,b,\alpha_i)} &= {\frac{1}{2}||\omega||^2} - \omega \sum_{i=1}^n {\alpha_i y_i x_i} - b\sum_{i=1}^n {\alpha_i y_i} + \sum_{i=1}^n {\alpha_i} &= {\frac{1}{2}||\omega||^2} - ||\omega||^2 + \sum_{i=1}^n {\alpha_i} &= \sum_{i=1}^n {\alpha_i} - {\frac{1}{2}||\omega||^2} &= \sum_{i=1}^n {\alpha_i} - {\frac{1}{2} \sum_{i=1}^n \sum_{j=1}^n {\alpha_i \alpha_j y_i y_j  \langle x_i, x_j \rangle}}\end{aligned} (8)">
+<img src="https://latex.codecogs.com/svg.latex?\begin{aligned}\underset{\omega,b}{\min}{L(\omega,b,\alpha_i)}\\&={\frac{1}{2}||\omega||^2}-\omega\sum_{i=1}^n{\alpha_iy_ix_i}-b\sum_{i=1}^n{\alpha_i y_i}+\sum_{i=1}^n{\alpha_i}\\&={\frac{1}{2}||\omega||^2}-||\omega||^2+\sum_{i=1}^n{\alpha_i}\\&=\sum_{i=1}^n{\alpha_i}-{\frac{1}{2}||\omega||^2}\\&=\sum_{i=1}^n{\alpha_i}-{\frac{1}{2}\sum_{i=1}^n\sum_{j=1}^n{\alpha_i\alpha_jy_iy_j\langle{x_i},x_j\rangle}}\end{aligned}\hspace{1cm}(8)">
 
 所以有，
 
-<img src="https://latex.codecogs.com/svg.latex?\arg \underset{\alpha_i \geq 0}{ \max} \underset{\omega, b}{\min} L(\omega, b, \alpha_i)=\begin{cases}\arg \underset{\alpha_i \geq 0}{\max}\{{\sum_{i=1}^n {\alpha_i} - {\frac{1}{2} \sum_{i=1}^n \sum_{j=1}^n {\alpha_i \alpha_j y_i y_j  \langle x_i, x_j \rangle}}}\} \\st. \quad \sum_{i=1}^n {\alpha_i y_j} = 0\end{cases} (9)">
+<img src="https://latex.codecogs.com/svg.latex?\arg\underset{\alpha_i\geq0}{\max}\underset{\omega,b}{\min}L(\omega,b,\alpha_i)=\begin{cases}\arg\underset{\alpha_i\geq0}{\max}\{{\sum_{i=1}^n{\alpha_i}-{\frac{1}{2}\sum_{i=1}^n\sum_{j=1}^n{\alpha_i\alpha_jy_iy_j\langle{x_i},x_j\rangle}}}\}\\st.\quad\sum_{i=1}^n{\alpha_iy_j}=0\end{cases}{(9)}">
 
 （9）式得优化问题可以直接用数值求解的方式计算，可用SMO算法。
 
@@ -105,7 +105,7 @@
 
 &emsp;&emsp;在线性不可分的情况下，支持向量机通过某种事先选择的非线性映射（核函数）将输入变量映射到一个高维空间中，在这个高维空间中构造最优分类超平面。
 
-<img src="https://latex.codecogs.com/svg.latex?\arg \underset{\alpha_i \geq 0}{ \max} \underset{\omega, b}{\min} L(\omega, b, \alpha_i)=\begin{cases}\arg \underset{\alpha_i \geq 0}{\max}\{{\sum_{i=1}^n {\alpha_i} - {\frac{1}{2} \sum_{i=1}^n \sum_{j=1}^n {\alpha_i \alpha_j y_i y_j K(x_i, x_j)}}}\} \\st. \quad \sum_{i=1}^n {\alpha_i y_j} = 0\end{cases}(10)">
+<img src="https://latex.codecogs.com/svg.latex?\arg\underset{\alpha_i\geq0}{\max}\underset{\omega,b}{\min}L(\omega,b,\alpha_i)=\begin{cases}\arg\underset{\alpha_i\geq0}{\max}\{{\sum_{i=1}^n{\alpha_i}-{\frac{1}{2}\sum_{i=1}^n\sum_{j=1}^n{\alpha_i\alpha_jy_iy_j{K}(x_i, x_j)}}}\}\\st.\quad\sum_{i=1}^n{\alpha_iy_j}=0\end{cases}(10)">
 
 - 原始方法
 
