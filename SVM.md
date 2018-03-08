@@ -93,7 +93,7 @@
 
 将（6）（7）带入（3）式得：
 
-<img src="https://latex.codecogs.com/svg.latex?\begin{aligned}\underset{\omega,b}{\min}{L(\omega,b,\alpha_i)}\\&={\frac{1}{2}||\omega||^2}-\omega\sum_{i=1}^n{\alpha_iy_ix_i}-b\sum_{i=1}^n{\alpha_i y_i}+\sum_{i=1}^n{\alpha_i}\\&={\frac{1}{2}||\omega||^2}-||\omega||^2+\sum_{i=1}^n{\alpha_i}\\&=\sum_{i=1}^n{\alpha_i}-{\frac{1}{2}||\omega||^2}\\&=\sum_{i=1}^n{\alpha_i}-{\frac{1}{2}\sum_{i=1}^n\sum_{j=1}^n{\alpha_i\alpha_jy_iy_j\langle{x_i},x_j\rangle}}\end{aligned}\hspace{1cm}(8)">
+<img src="https://latex.codecogs.com/svg.latex?\begin{aligned}\underset{\omega,b}{\min}{L(\omega,b,\alpha_i)}\\&={\frac{1}{2}||\omega||^2}-\omega\sum_{i=1}^n{\alpha_iy_ix_i}-b\sum_{i=1}^n{\alpha_iy_i}+\sum_{i=1}^n{\alpha_i}\\&={\frac{1}{2}||\omega||^2}-||\omega||^2+\sum_{i=1}^n{\alpha_i}\\&=\sum_{i=1}^n{\alpha_i}-{\frac{1}{2}||\omega||^2}\\&=\sum_{i=1}^n{\alpha_i}-{\frac{1}{2}\sum_{i=1}^n\sum_{j=1}^n{\alpha_i\alpha_jy_iy_j\langle{x_i},x_j\rangle}}\end{aligned}\hspace{1cm}(8)">
 
 所以有，
 
@@ -122,4 +122,4 @@
 
 - <img src="https://latex.codecogs.com/svg.latex?K">分类问题上，可用SVM训练出<img src="https://latex.codecogs.com/svg.latex?K">个分类器，每个分类器将训练样本分成<img src="https://latex.codecogs.com/svg.latex?K_i">类和非<img src="https://latex.codecogs.com/svg.latex?K_i">类。此种方法会造成一个样本数据属于多个类别的情况，上左图阴影部分。
 
-- 在<img src="https://latex.codecogs.com/svg.latex?K">分类的情况下，训练出<img src="https://latex.codecogs.com/svg.latex?\frac {K(K-1)}{2}">个分类器，即每两个类别训练出一个分类器，然后根据<img src="https://latex.codecogs.com/svg.latex?\frac {K(K-1)}{2}">个分类器的结果，采用投票方法给出预测结果。
+- 在<img src="https://latex.codecogs.com/svg.latex?K">分类的情况下，训练出<img src="https://latex.codecogs.com/svg.latex?\frac{K(K-1)}{2}">个分类器，即每两个类别训练出一个分类器，然后根据<img src="https://latex.codecogs.com/svg.latex?\frac{K(K-1)}{2}">个分类器的结果，采用投票方法给出预测结果。
